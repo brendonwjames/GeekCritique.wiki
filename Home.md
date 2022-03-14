@@ -1,0 +1,3 @@
+Welcome to the GeekCritique wiki!
+
+More info to come...
