@@ -2,7 +2,7 @@ Welcome to the GeekCritique wiki!
 
 ## Database Schema
 
-![GeekCritique](https://github.com/brendonwjames/GeekCritique/wiki/Database-Schema)
+[GeekCritique](https://github.com/brendonwjames/GeekCritique/wiki/Database-Schema)
 
 ## [Feature List](https://github.com/brendonwjames/GeekCritique/wiki/Feature-List)
 
