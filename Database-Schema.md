@@ -1,1 +1,1 @@
-https://dbdiagram.io/d/622ecdb961d06e6eadf579a6
+[Database Schema](https://dbdiagram.io/d/622ecdb961d06e6eadf579a6)
