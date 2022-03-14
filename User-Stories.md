@@ -25,9 +25,9 @@
 
 # Games
 ## Create Games Post
-* As a registered user, I want to be able to create my own post on the website, so I can share my interests with others.
+* As a registered user, I want to be able to create my own game post on the website, so I can share my interests with others.
 ### Acceptance Criteria 
-* When I'm logged in there will be a "Create Post" button.
+* When I'm logged in there will be an "Add Game" button.
 * When I click the button I am directed to a post form with name field, description field, img_src field, and a submit button.
 * Once I click the submit button I will be directed to my home page.
 
