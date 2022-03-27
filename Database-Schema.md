@@ -1,4 +1,5 @@
-[Database Schema](https://dbdiagram.io/d/622ecdb961d06e6eadf579a6)
+## Database Schema
+<img width="840" alt="DatabaseSchema" src="https://user-images.githubusercontent.com/92548825/160266513-0fb38ae8-920d-4223-805e-813e561d24e2.png">
 
 ## Users
 
