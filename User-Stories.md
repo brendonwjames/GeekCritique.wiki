@@ -71,7 +71,7 @@
 * The rating will be required, the text input will not be required. I can write my own review, or leave it blank, in the text box and hit submit to add my review and rating.
 * My new review will be added to the list of posted reviews for the post.
 
-## Update Review (possibly optional, I may not want to allow review edits, only deletes)
+## Update Review
 * As a registered user, I want to be able to edit my reviews, so that I can fix mistakes and rephrase if necessary.
 ### Acceptance Criteria
 * When I'm logged in, I will see a button for editing my own reviews.
@@ -85,7 +85,7 @@
 * When I click the delete button, a confirm delete button will popup to confirm my delete. 
 * When I click the confirm delete button, my review will be removed from the reviews section.
 
-## Planned/In Progress Features
+# Planned/In Progress Feature
 
 # Shelves
 ## Create Shelf
