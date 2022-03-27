@@ -4,8 +4,7 @@
 ### Acceptance Criteria
 * When I navigate to the site, I am directed to a login page with a clear sign up button.
 * When I click the sign up button, I am directed to a sign up form to create an account.
-* When signing up I should be prompted to enter a username, email address, password, confirm password and a button to submit and redirect to a home page. 
-* If I unsuccessfully try to sign up, the page should refresh with the info I have already input filled in.
+* When signing up I should be prompted to enter a username, email address, password, confirm password, profile picture url source, and a button to submit and redirect to a home page. 
 * I want to feel like my account is safe. My account should not be able to be logged into with false information.
 
 ## Log in
@@ -28,7 +27,7 @@
 * As a registered user, I want to be able to create my own game post on the website, so I can share my interests with others.
 ### Acceptance Criteria 
 * When I'm logged in there will be an "Add Game" button.
-* When I click the button I am directed to a post form with name field, description field, img_src field, and a submit button.
+* When I click the button I am directed to a post form with name field, content field, img_src field, and a submit button.
 * Once I click the submit button I will be directed to my home page.
 
 ## Read Games Post
@@ -85,6 +84,8 @@
 * When I'm logged in, I will see a button for editing reviews that I wrote on posts.
 * When I click the delete button, a confirm delete button will popup to confirm my delete. 
 * When I click the confirm delete button, my review will be removed from the reviews section.
+
+## Planned/In Progress Features
 
 # Shelves
 ## Create Shelf
